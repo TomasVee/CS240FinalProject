@@ -1,4 +1,4 @@
-# PitchASM | Module 2
+# PitchASM 
 PitchASM registers 13 soccer-scoreboard instructions with MARS LE. The packaged command-line launcher activates the extension and invokes the MARS assembler and simulator. Start in the extracted folder containing PitchASM.jar.
 
 ## Run a match
