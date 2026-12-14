@@ -1,0 +1,28 @@
+$ java -jar PitchASM.jar examples/scoreboard.asm
+Output:
+3
+1
+Exit code: 0
+
+$ java -jar PitchASM.jar examples/stoppage.asm
+Output:
+3
+2
+1
+0
+Exit code: 0
+
+$ java -jar PitchASM.jar examples/shootout.asm
+Input lines: 1 0 1 1 0
+Output:
+3
+Exit code: 0
+
+$ java -jar PitchASM.jar examples/shootout.asm
+Input lines: 2
+Diagnostic:
+Error in examples/shootout.asm line 6: Runtime exception at 0x0040000c: Invalid kick. Enter 0 or 1.
+
+Processing terminated due to errors.
+Exit code: 3
+

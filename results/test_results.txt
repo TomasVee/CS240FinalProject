@@ -1,0 +1,27 @@
+test_five_penalties (test_contract.DesignContracts.test_five_penalties) ... ok
+test_home_goal (test_contract.DesignContracts.test_home_goal) ... ok
+test_invalid_kick (test_contract.DesignContracts.test_invalid_kick) ... ok
+test_missing_label (test_contract.DesignContracts.test_missing_label) ... ok
+test_three_added_minutes (test_contract.DesignContracts.test_three_added_minutes) ... ok
+test_all_thirteen_binary_encodings (test_implementation.ImplementationTests.test_all_thirteen_binary_encodings) ... ok
+test_backward_zero_branch (test_implementation.ImplementationTests.test_backward_zero_branch) ... ok
+test_bitwise_and (test_implementation.ImplementationTests.test_bitwise_and) ... ok
+test_data_slots_are_independent (test_implementation.ImplementationTests.test_data_slots_are_independent) ... ok
+test_immediate_out_of_range (test_implementation.ImplementationTests.test_immediate_out_of_range) ... ok
+test_invalid_register (test_implementation.ImplementationTests.test_invalid_register) ... ok
+test_kick_zero (test_implementation.ImplementationTests.test_kick_zero) ... ok
+test_missing_input (test_implementation.ImplementationTests.test_missing_input) ... ok
+test_nonzero_branch_falls_through (test_implementation.ImplementationTests.test_nonzero_branch_falls_through) ... ok
+test_pass_copies_without_altering_source (test_implementation.ImplementationTests.test_pass_copies_without_altering_source) ... ok
+test_signed_immediate_limits (test_implementation.ImplementationTests.test_signed_immediate_limits) ... ok
+test_slot_out_of_range (test_implementation.ImplementationTests.test_slot_out_of_range) ... ok
+test_text_kick (test_implementation.ImplementationTests.test_text_kick) ... ok
+test_unknown_opcode (test_implementation.ImplementationTests.test_unknown_opcode) ... ok
+test_whistle_stops_output (test_implementation.ImplementationTests.test_whistle_stops_output) ... ok
+test_word_wraps_at_32_bits (test_implementation.ImplementationTests.test_word_wraps_at_32_bits) ... ok
+test_zero_register (test_implementation.ImplementationTests.test_zero_register) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 5.347s
+
+OK
